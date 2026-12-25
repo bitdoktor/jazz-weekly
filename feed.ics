@@ -6,1301 +6,462 @@ METHOD:PUBLISH
 X-WR-CALNAME:Boston Jazz Weekly
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:e-2026-10-20-italian-songbook-with-scanzonati-stefano-marchese-and-andrea-pejrolo-ec2e264c@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261021T000000Z
-DTEND:20261021T020000Z
-SUMMARY:Italian Songbook with Scanzonati: Stefano Marchese and Andrea Pejro
- lo at Berklee Performance Center
-LOCATION:136 Massachusetts Ave\, Boston\, MA 02115
-DESCRIPTION:Scanzonati is a decade-running project led by Berklee faculty v
- ocalist Stefano Marchese and bassist-arranger Andrea Pejrolo that reimagin
- es Italian and Mediterranean songwriting through contemporary jazz harmony
-  and improvisation. Tickets: https://www.berklee.edu/BPC
+UID:e-2026-12-26-greg-abate-jazz-quartet-99cb60a8@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20261227T010000Z
+DTEND:20261227T030000Z
+SUMMARY:Greg Abate Jazz Quartet at The Mass Arts Center
+LOCATION:The Mass Arts Center\, Mansfield
+DESCRIPTION:Rhode Island-based bebop saxophonist who played lead alto in th
+ e Ray Charles Orchestra in the early 1970s and has since toured and record
+ ed widely as a leader\, including two albums with Phil Woods. He teaches j
+ azz at Rhode Island College. Tickets: https://massartscenter.org
 CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-10-21-jerron-paxton-and-dennis-lichtman-0174ea37@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261021T230000Z
-DTEND:20261022T010000Z
-SUMMARY:Jerron Paxton and Dennis Lichtman at Rockport Music
-LOCATION:37 Main St\, Rockport\, MA 01966
-DESCRIPTION:Acoustic blues/old-time duo pairing multi-instrumentalist Jerro
- n "Blind Boy" Paxton (banjo\, fiddle\, piano\, guitar\; released on Smiths
- onian Folkways and Analogue Productions\, featured in the documentary 'The
-  American Epic Sessions') with NYC clarinetist/multi-instrumentalist Denni
- s Lichtman (Carnegie Hall performer\, credits on HBO's Succession and The 
- Plot Against America). Both are established touring musicians in the tradi
- tional jazz/blues scene. Tickets: https://tickets.rockportmusic.org/events
+UID:e-2026-12-27-jimmys-jazz-brunch-bryan-killough-trio-820b51d8@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20261227T150000Z
+DTEND:20261227T170000Z
+SUMMARY:Bryan Killough Trio at Jimmy's Jazz & Blues Club
+LOCATION:135 Congress St\, Portsmouth\, NH 03801
+DESCRIPTION:Trio led by Bryan Killough\, a guitarist and music historian wi
+ th about twenty years on the New England scene. He lectures and performs o
+ n Django Reinhardt and plays with the Hot Club of Portland. Tickets: https
+ ://jimmysoncongress.com/event/jimmys-jazz-brunch-bryan-killough-trio/
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2026-12-28-local-artist-series-wake-up-mama-bf82663a@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20261229T000000Z
+DTEND:20261229T020000Z
+SUMMARY:Wake Up Mama at Jimmy's Jazz & Blues Club
+LOCATION:135 Congress St\, Portsmouth\, NH 03801
+DESCRIPTION:Allman Brothers Band tribute founded in 2022 in Portland\, Main
+ e. The group has played Portland House of Music\, Vinegar Hill Music Theat
+ re and Jimmy's. Tickets: https://jimmysoncongress.com/event/local-artist-s
+ eries-wake-up-mama/
 CATEGORIES:blues
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-10-21-trace-zacur-sextet-live-a5948b8e@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261021T230000Z
-DTEND:20261022T010000Z
-SUMMARY:Trace Zacur Sextet at The Mad Monkfish
-LOCATION:The Mad Monkfish\, Cambridge
-DESCRIPTION:Boston-area jazz-funk sextet led by saxophonist and 2020 Berkle
- e graduate Trace Zacur\, playing original fusion-leaning jazz with deep gr
- ooves at local clubs like the Mad Monkfish. Tickets: https://jazzboston.or
- g/jazz-calendar?trace-zacur-sextet-live&event_id=433340&fid=1
-CATEGORIES:jazz
+UID:e-2026-12-31-david-rivera-y-la-bambula-on-new-year-s-eve-9baa5c93@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270101T000000Z
+DTEND:20270101T020000Z
+SUMMARY:David Rivera Y La Bámbula on New Year's Eve at Long Live Roxbury
+LOCATION:Long Live Roxbury\, Boston
+DESCRIPTION:Led by Puerto Rican drummer\, singer and Berklee graduate David
+  Rivera\, the band roots its sound in bomba and plena and mixes in Afro-Cu
+ ban\, jazz\, funk and R&B. It was selected for globalFEST 2026 at Lincoln 
+ Center. Tickets: https://bostix.org/event/david-rivera-y-la-bambula-on-new
+ -years-eve/
+CATEGORIES:latin
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-10-21-danilo-perez-trio-panamonk-featuring-ben-street-adam-cruz-d09877a2@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261021T233000Z
-DTEND:20261022T013000Z
-SUMMARY:Danilo Pérez Trio: Panamonk at Jimmy's Jazz & Blues Club
+UID:e-2026-12-31-jimmys-nye-party-2026-with-bt-alc-big-band-7b9cec1a@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270101T000000Z
+DTEND:20270101T020000Z
+SUMMARY:Jimmy’s Nye Party 2026 with BT Alc Big Band at Jimmy's Jazz & Blu
+ es Club
 LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Panamanian pianist and composer Danilo Pérez has been active s
- ince 1989\, when Dizzy Gillespie appointed him to the United Nation Orches
- tra\; he has since won multiple Grammy Awards as part of Wayne Shorter's q
- uartet and recorded for Impulse!\, Verve\, and Mack Avenue. Tickets: https
- ://jimmysoncongress.com/event/danilo-perez-trio-panamonk/
+DESCRIPTION:Boston funk big band co-led by trombonist Brian Thomas and trum
+ peter Alex Lee-Clark\, formed in 2011. Its original music draws on funk\, 
+ soul\, hip-hop\, Afrobeat and jazz\; Hearing The Truth (2023) was its fift
+ h album. Tickets: https://jimmysoncongress.com/event/jimmys-nye-2026/
 CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-10-21-christian-mcbride-and-ursa-major-6fdca125@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261022T000000Z
-DTEND:20261022T020000Z
-SUMMARY:Christian McBride and Ursa Major at Berklee Performance Center
-LOCATION:136 Massachusetts Ave\, Boston\, MA 02115
-DESCRIPTION:Christian McBride is an eleven-time Grammy-winning bassist\, ba
- ndleader\, and composer\, active since 1989 and artistic director of the N
- ewport Jazz Festival since 2016\; Ursa Major is his current backing ensemb
- le for this appearance. Tickets: https://www.berklee.edu/BPC
+UID:e-2026-12-31-new-years-eve-with-samara-joy-and-the-boston-pops-0592daba@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+SUMMARY:New Year’s Eve with Samara Joy and the Boston Pops at Symphony Ha
+ ll
+LOCATION:Symphony Hall\, Boston
+DESCRIPTION:Six-time Grammy-winning jazz vocalist\, named Best New Artist i
+ n 2023. Her Verve album Portrait won the 2026 Grammy for Best Jazz Vocal A
+ lbum. Tickets: https://bso.org/
 CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-10-22-jazz-square-celebration-featuring-gregory-groover-jr-41ae50cc@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261022T223000Z
-DTEND:20261023T003000Z
-SUMMARY:Jazz Square Celebration at Union Church
-LOCATION:Union Church\, Boston
-DESCRIPTION:Headlined by saxophonist Gregory Groover Jr.\, a Boston-bred\, 
- Berklee Global Jazz Institute-trained bandleader who made his Criss Cross 
- Jazz Records debut with 'Loveabye' (2024) and has performed with Esperanza
-  Spalding\, Terri Lyne Carrington\, and Danilo Perez. Tickets: https://jaz
- zboston.org/jazz-calendar?jazz-square-celebration-featuring-gregory-groove
- r-jr&event_id=432592&fid=1
+UID:e-2026-12-31-ring-in-the-new-year-with-jackiem-joyner-ultimate-packages-and-tickets-on-sale-now-2030-57f9a39b@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270101T013000Z
+DTEND:20270101T033000Z
+SUMMARY:Ring IN The New Year With Jackiem Joyner (Ultimate Packages and Tic
+ kets on Sale Now) at Scullers Jazz Club
+LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
+DESCRIPTION:Smooth jazz saxophonist born in Norfolk\, Virginia and raised i
+ n Syracuse\, New York. His single "I'm Waiting for You" topped Billboard's
+  smooth jazz chart\, and he has recorded for Mack Avenue's Artistry Music 
+ imprint. Tickets: https://www.ticketweb.com/search?q=jackiem+joyner+sculle
+ rs
 CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-10-22-ian-buss-quartet-a672fc85@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261022T230000Z
-DTEND:20261023T010000Z
-SUMMARY:Ian Buss Quartet at The Mad Monkfish
-LOCATION:The Mad Monkfish\, Cambridge
-DESCRIPTION:Led by saxophonist/composer Ian Buss\, a New England Conservato
- ry graduate student performing original music and fresh takes on jazz/blue
- s standards\; the quartet has appeared across the US\, Canada\, and Mexico
- . Tickets: https://jazzboston.org/jazz-calendar?ian-buss-quartet&event_id=
- 432684&fid=1
+UID:e-2026-12-31-ring-in-the-new-year-with-jackiem-joyner-ultimate-packages-and-tickets-on-sale-now-2300-c9424f59@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270101T040000Z
+DTEND:20270101T060000Z
+SUMMARY:Ring IN The New Year With Jackiem Joyner (Ultimate Packages and Tic
+ kets on Sale Now) at Scullers Jazz Club
+LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
+DESCRIPTION:Smooth jazz saxophonist born in Norfolk\, Virginia and raised i
+ n Syracuse\, New York. His single "I'm Waiting for You" topped Billboard's
+  smooth jazz chart\, and he has recorded for Mack Avenue's Artistry Music 
+ imprint. Tickets: https://www.ticketweb.com/search?q=jackiem+joyner+sculle
+ rs
 CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-10-22-mehmet-ali-sanlkol-quintet-c1794ede@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261022T233000Z
-DTEND:20261023T013000Z
-SUMMARY:Mehmet Ali Sanlıkol Quintet at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Turkish-American composer\, pianist\, and Berklee-trained jazz 
- musician\; founder of the Dünya musicians' collective and leader of Mehme
- t Ali Sanlıkol & Whatsnext?\, blending Turkish traditions with jazz. Rece
- ived Grammy nominations with the string ensemble A Far Cry in 2014 and 202
- 3. Tickets: https://www.ticketweb.com/venue/regattabar-cambridge-ma/748814
+UID:e-2027-01-03-jimmys-jazz-brunch-lenny-bradford-trio-e30fa354@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270103T150000Z
+DTEND:20270103T170000Z
+SUMMARY:Lenny Bradford Trio at Jimmy's Jazz & Blues Club
+LOCATION:135 Congress St\, Portsmouth\, NH 03801
+DESCRIPTION:Trio led by bassist Lenny Bradford\, whose past credits include
+  Bo Diddley and Commander Cody and His Lost Planet Airmen. He also plays g
+ roove-leaning jazz with guitarist Cory Magno and drummer Steve Barbuto as 
+ The Approximations. Tickets: https://jimmysoncongress.com/event/jimmys-jaz
+ z-brunch-lenny-bradford-trio/
 CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-10-22-guitar-night-jazz-and-blues-student-showcase-a5b34c92@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261023T000000Z
-DTEND:20261023T020000Z
-SUMMARY:Guitar Night: Jazz and Blues Student Showcase at Berklee Performanc
- e Center
-LOCATION:136 Massachusetts Ave\, Boston\, MA 02115
-DESCRIPTION:A student showcase event featuring guitar students rather than 
- a single touring act\; no individual performer bios available. Tickets: ht
- tps://www.berklee.edu/BPC
+UID:e-2027-01-08-kenny-garrett-and-sounds-from-the-ancestors-974a3336@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+SUMMARY:Kenny Garrett And Sounds From The Ancestors at Scullers Jazz Club
+LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
+DESCRIPTION:Detroit-born alto saxophonist\, 2023 NEA Jazz Master and alumnu
+ s of Miles Davis's band and Art Blakey's Jazz Messengers. He leads Sounds 
+ From The Ancestors\, the band named for his 2021 Mack Avenue album. Ticket
+ s: https://scullersjazz.com/upcoming-events/
 CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-10-22-jorge-perez-albela-s-new-earth-band-547d3371@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261023T021500Z
-DTEND:20261023T041500Z
-SUMMARY:Jorge Perez-Albela's New Earth Band at The Lilypad
+UID:e-2027-01-08-music-worcester-presents-jason-moran-the-music-of-duke-ellington-my-heart-sings-d01b3ee3@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270109T003000Z
+DTEND:20270109T023000Z
+SUMMARY:Music Worcester Presents: Jason Moran - The Music of Duke Ellington
+ \, My Heart Sings at BrickBox Theater at the JMAC
+LOCATION:BrickBox Theater at the JMAC\, Worcester
+DESCRIPTION:Houston-born pianist\, composer and 2010 MacArthur Fellow who t
+ eaches at New England Conservatory. His solo program My Heart Sings reimag
+ ines Duke Ellington's music. Tickets: https://www.musicworcester.org/event
+ s/jason-moran/
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-09-kenny-garrett-and-sounds-from-the-ancestors-1900-8bbe33c4@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:Kenny Garrett And Sounds From The Ancestors at Scullers Jazz Club
+LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
+DESCRIPTION:Detroit-born alto saxophonist\, 2023 NEA Jazz Master and alumnu
+ s of Miles Davis's band and Art Blakey's Jazz Messengers. He leads Sounds 
+ From The Ancestors\, the band named for his 2021 Mack Avenue album. Ticket
+ s: https://www.ticketweb.com/search?q=KENNY+GARRETT+SCULLERS
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-09-a-band-of-brothers-58035307@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270110T003000Z
+DTEND:20270110T023000Z
+SUMMARY:A Band of Brothers at Jimmy's Jazz & Blues Club
+LOCATION:135 Congress St\, Portsmouth\, NH 03801
+DESCRIPTION:Allman Brothers Band tribute founded by Boston guitarists Ryan 
+ Taylor and Johnny Trama\, featuring former Dickey Betts Band keyboardist a
+ nd vocalist Matt Zeiner. Tickets: https://jimmysoncongress.com/event/a-ban
+ d-of-brothers/
+CATEGORIES:blues
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-09-roomful-of-blues-5b4e5480@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270110T010000Z
+DTEND:20270110T030000Z
+SUMMARY:Roomful of Blues at The Center for Arts in Natick
+LOCATION:The Center for Arts in Natick\, Natick
+DESCRIPTION:Horn-driven blues and swing band formed in Westerly\, Rhode Isl
+ and\, in 1967 by guitarist Duke Robillard and pianist Al Copley. The group
+  has earned five Grammy nominations and seven Blues Music Awards. Tickets:
+  https://tcan.org/
+CATEGORIES:blues
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-09-kenny-garrett-and-sounds-from-the-ancestors-2100-79099408@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270110T020000Z
+DTEND:20270110T040000Z
+SUMMARY:Kenny Garrett And Sounds From The Ancestors at Scullers Jazz Club
+LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
+DESCRIPTION:Detroit-born alto saxophonist\, 2023 NEA Jazz Master and alumnu
+ s of Miles Davis's band and Art Blakey's Jazz Messengers. He leads Sounds 
+ From The Ancestors\, the band named for his 2021 Mack Avenue album. Ticket
+ s: https://www.ticketweb.com/search?q=KENNY+GARRETT+SCULLERS
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-10-jimmys-jazz-brunch-paul-heckel-trio-92716f02@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270110T150000Z
+DTEND:20270110T170000Z
+SUMMARY:Paul Heckel Trio at Jimmy's Jazz & Blues Club
+LOCATION:135 Congress St\, Portsmouth\, NH 03801
+DESCRIPTION:Trio led by vibraphonist Paul Heckel\, an active freelancer on 
+ the New England jazz scene for over 30 years who leads groups from duo to 
+ quartet and larger. Tickets: https://jimmysoncongress.com/event/jimmys-jaz
+ z-brunch-paul-heckel-trio-2/
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-10-berklee-faculty-jazz-series-bruno-raberg-trio-b8049a42@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270110T200000Z
+DTEND:20270110T220000Z
+SUMMARY:Berklee Faculty Jazz Series: Bruno Råberg Trio at First Parish Way
+ land
+LOCATION:First Parish Wayland\, Wayland
+DESCRIPTION:Swedish-born bassist\, composer and Berklee professor\, based i
+ n the U.S. since 1981. His albums as a leader include the trio date Tailwi
+ nd with pianist Bruce Barth and the 2023 solo bass album Look Inside. Tick
+ ets: https://bostix.org/event/berklee-faculty-jazz-series-bruno-raberg-tri
+ o/
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-10-jake-leckie-quintet-at-the-lilypad-d9f57122@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270110T200000Z
+DTEND:20270110T220000Z
+SUMMARY:Jake Leckie Quintet at the Lilypad at The Lilypad
 LOCATION:The Lilypad\, Cambridge
-DESCRIPTION:Lima-born\, Boston-based drummer/percussionist and Afro-Peruvia
- n jazz specialist\; a Berklee Global Jazz Institute graduate (summa cum la
- ude) who has worked as a sideman to Grammy winners Maria Schneider and Dan
- ilo Pérez. Tickets: https://jazzboston.org/jazz-calendar?jorge-perez-albe
- la-s-new-earth-band&event_id=433577&fid=1
-CATEGORIES:latin
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-23-brian-simpson-0b8b916c@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261023T230000Z
-DTEND:20261024T010000Z
-SUMMARY:Brian Simpson at Scullers Jazz Club
-LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
-DESCRIPTION:Contemporary/smooth jazz pianist and Shanachie Records recordin
- g artist active since the mid-1990s\, with multiple Billboard smooth jazz 
- chart entries. He has served as musical director for the Dave Koz and Frie
- nds and Smooth Jazz cruises and recorded alongside Dave Koz\, Gerald Albri
- ght\, and Jonathan Butler. Tickets: https://www.ticketweb.com/event/brian-
- simpson-scullers-jazz-club-tickets/15014613
+DESCRIPTION:Boston-born\, Los Angeles-based bassist and composer whose musi
+ c draws on jazz\, folk\, classical\, gospel and Latin traditions. His albu
+ ms as a leader include The Abode (2019) and Planter of Seeds (2024). Ticke
+ ts: https://bostix.org/event/jake-leckie-quintet-at-the-lilypad/
 CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-10-23-joe-block-quintet-there-is-always-hope-album-release-show-291d41b7@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261023T230000Z
-DTEND:20261024T010000Z
-SUMMARY:Joe Block Quintet: There Is Always Hope (Album Release Show) at Reg
- attabar
-LOCATION:Regattabar\, Cambridge
-DESCRIPTION:Philadelphia-born pianist and composer\, formerly of Kurt Rosen
- winkel's Riptet and a performer with Wynton Marsalis and the Jazz at Linco
- ln Center Orchestra\; celebrates his bandleader album There Is Always Hope
-  (Blue Engine Records) with his quintet. Tickets: https://jazzboston.org/j
- azz-calendar?joe-block-quintet-there-is-always-hope-album-release-show&eve
- nt_id=430670&fid=1
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-23-coco-montoya-aaf3bbb7@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261023T233000Z
-DTEND:20261024T013000Z
-SUMMARY:Coco Montoya at Jimmy's Jazz & Blues Club
+UID:e-2027-01-13-nth-power-63b8557d@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270114T003000Z
+DTEND:20270114T023000Z
+SUMMARY:The Nth Power at Jimmy's Jazz & Blues Club
 LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Blues guitarist who apprenticed under Albert Collins and spent 
- a decade with John Mayall & the Bluesbreakers before launching a solo care
- er on Alligator\, Blind Pig\, and Ruf Records\; twelve solo albums to date
- . Tickets: https://jimmysoncongress.com/event/coco-montoya/
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-23-jazz-sanctuary-featuring-jason-palmer-and-kevin-harris-76f4cef5@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261024T000000Z
-DTEND:20261024T020000Z
-SUMMARY:Jazz Sanctuary at United Parish in Brookline
-LOCATION:United Parish in Brookline\, Brookline
-DESCRIPTION:Headlined by trumpeter Jason Palmer (Berklee/NEC jazz faculty\,
-  Chamber Music America New Jazz Works grantee\, 20-year Wally's Cafe resid
- ency) and pianist Kevin Harris (Berklee faculty\, NEC-trained\, recording 
- artist on Patient Harvest and The Butterfly Chronicles). Tickets: https://
- jazzboston.org/jazz-calendar?jazz-sanctuary-featuring-jason-palmer-and-kev
- in-harris&event_id=432253&fid=1
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-24-ladies-who-lunch-men-s-edition-with-john-abernathy-brian-de-lorenzo-and-robert-saoud-e87da80d@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261024T153000Z
-DTEND:20261024T173000Z
-SUMMARY:The Ladies Who Lunch - Men's Edition with John Abernathy\, Brian De
-  Lorenzo and Robert Saoud at Club Cafe
-LOCATION:Club Cafe\, Boston
-DESCRIPTION:A cabaret revue presented by Josephine's Cabaret at Club Cafe i
- n Boston\; no jazz or blues musical credentials were found for the named p
- erformers. Tickets: https://jazzboston.org/jazz-calendar?the-ladies-who-lu
- nch-men-s-edition-with-john-abernathy-brian-de-lorenzo-and-robert-saoud&ev
- ent_id=429824&fid=1
-CATEGORIES:vocal jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-24-dafnis-prieto-si-o-si-quartet-4d0d9f8b@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261024T230000Z
-DTEND:20261025T010000Z
-SUMMARY:Dafnis Prieto Sí o Sí Quartet at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Led by Cuban-born drummer/composer Dafnis Prieto\, a MacArthur 
- Fellow and Grammy winner for Best Latin Jazz Album (Back to the Sunset\, 2
- 018) with multiple additional Grammy and Latin Grammy nominations. Active 
- on the jazz and Afro-Cuban scene since the early 1990s and on faculty at t
- he University of Miami's Frost School of Music. Tickets: https://www.ticke
- tweb.com/venue/regattabar-cambridge-ma/748814
-CATEGORIES:latin
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-24-jazz-sunday-john-dalton-s-spheres-of-influence-peter-perfido-dominique-humbert-0e57f8ee@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261024T230000Z
-DTEND:20261025T010000Z
-SUMMARY:Jazz Sunday: John Dalton's Spheres of Influence / Peter Perfido & D
- ominique Humbert at The Square Root
-LOCATION:The Square Root\, Roslindale
-DESCRIPTION:Appears to be a regular local jazz-series double bill pairing d
- rummer John Dalton's group Spheres of Influence with a Peter Perfido & Dom
- inique Humbert duo/set. No independently verifiable national credentials f
- ound for either act. Tickets: https://jazzboston.org/jazz-calendar?jazz-su
- nday-john-dalton-s-spheres-of-influence-peter-perfido-dominique-humbert&ev
- ent_id=432005&fid=1
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-24-tim-ray-trio-feat-edmar-colon-tickets-on-sale-now-64029434@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261024T230000Z
-DTEND:20261025T010000Z
-SUMMARY:Tim Ray Trio feat Edmar Colon - Tickets on Sale Now at Scullers Jaz
- z Club
-LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
-DESCRIPTION:Tim Ray\, Berklee piano professor\, served as music director an
- d pianist for Tony Bennett from 2016-2021 and toured 15+ years with Lyle L
- ovett\; he records for the independent Whaling City Sounds label. Saxophon
- ist Edmar Colon has performed at Boston Symphony Hall exploring Afro-Puert
- o Rican musical traditions\, but no further verifiable credentials were fo
- und for him. Tickets: https://www.ticketweb.com/event/the-tim-ray-trio-plu
- s-scullers-jazz-club-tickets/15017013?pl=scullers
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-24-love-dogs-live-97bba99b@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261024T230000Z
-DTEND:20261025T010000Z
-SUMMARY:The Love Dogs at The Fallout Shelter
-LOCATION:The Fallout Shelter\, Norwood
-DESCRIPTION:Boston-based septet founded in the early 1990s playing jump blu
- es\, New Orleans R&B\, and early rock 'n' roll\, led by vocalist Eddie Sch
- eer. Released three albums on Tone-Cool Records and were voted Best New En
- gland Band by Blues Audience magazine. Tickets: https://jazzboston.org/jaz
- z-calendar?the-love-dogs-live&event_id=428687&fid=1
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-24-aardvark-jazz-orchestra-celebrating-america250-41479d09@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261024T233000Z
-DTEND:20261025T013000Z
-SUMMARY:Aardvark Jazz Orchestra: Celebrating America250 at Church of the Co
- venant
-LOCATION:Church of the Covenant\, Boston
-DESCRIPTION:Boston-based jazz big band founded in 1973 by trumpeter/compose
- r Mark Harvey\, who remains its music director\; one of the longest contin
- uously active jazz ensembles in the region\, playing repertoire spanning E
- llingtonia to original postmodern compositions. Tickets: https://jazzbosto
- n.org/jazz-calendar?aardvark-jazz-orchestra-celebrating-america250&event_i
- d=431753&fid=1
-CATEGORIES:big band
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-24-anthony-geraci-w-special-guest-barrence-whitfield-1ad235bb@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261025T000000Z
-DTEND:20261025T020000Z
-SUMMARY:Anthony Geraci w/ Special Guest Barrence Whitfield at Spire Center 
- for the Performing Arts
-LOCATION:Spire Center for the Performing Arts\, Plymouth
-DESCRIPTION:Boston-based blues pianist Anthony Geraci\, a founding member o
- f Sugar Ray & the Bluetones and Ronnie Earl & the Broadcasters\, received 
- a 2001 Grammy nomination for Best Traditional Blues Album\; he co-headline
- s with soul-blues shouter Barrence Whitfield\, longtime frontman of Barren
- ce Whitfield & the Savages on Rounder Records. Tickets: https://jazzboston
- .org/jazz-calendar?anthony-geraci-w-special-guest-barrence-whitfield&event
- _id=423174&fid=1
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-25-jimmys-jazz-brunch-brad-myrick-band-c49bf259@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261025T140000Z
-DTEND:20261025T160000Z
-SUMMARY:Brad Myrick Band at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:No biographical information\, discography\, or press coverage c
- ould be found for the Brad Myrick Band\; appears to be a local act perform
- ing in Jimmy's regular jazz brunch series. Tickets: https://jimmysoncongre
- ss.com/event/jimmys-jazz-brunch-brad-myrick-band/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-25-eulipiajazz-outisphere-ensemble-670508a0@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261025T180000Z
-DTEND:20261025T200000Z
-SUMMARY:EulipiaJazz Outisphere Ensemble at Mystic Open Studio
-LOCATION:Mystic Open Studio\, Arlington
-DESCRIPTION:Arlington\, MA-based improvised-music ensemble under the Eulipi
- aJazz production banner\, which produces jazz/improvised performances feat
- uring players such as Scott Samenfeld (bass)\, Eric Dahlman (trumpet)\, Er
- ik Van Dam (saxes)\, Todd Brunel (clarinet/bass clarinet)\, and Eric Rosen
- thal (drums). Tickets: https://jazzboston.org/jazz-calendar?eulipiajazz-ou
- tisphere-ensemble-at-mystic-open-studio&event_id=433223&fid=1
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-25-qarts-gallery-jazz-series-man-on-land-featuring-lihi-haruvi-10f0c1c8@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261025T200000Z
-DTEND:20261025T220000Z
-SUMMARY:QArts Gallery Jazz Series - Man on Land at QArts Gallery
-LOCATION:QArts Gallery\, Quincy
-DESCRIPTION:Man On Land is a Boston jazz trio (pianist Brian Friedland\, ba
- ssist Greg Loughman\, drummer Austin McMahon) expanded on their 2025 album
-  Echo the Hills by saxophonist Lihi Haruvi\, an internationally touring im
- proviser and Berklee Global Jazz Institute faculty member. Tickets: https:
- //jazzboston.org/jazz-calendar?qarts-gallery-jazz-series-man-on-land-featu
- ring-lihi-haruvi&event_id=432480&fid=1
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-25-boston-blues-challenge-972c49a9@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261025T220000Z
-DTEND:20261026T000000Z
-SUMMARY:The Boston Blues Challenge at The Fallout Shelter
-LOCATION:The Fallout Shelter\, Norwood
-DESCRIPTION:Annual competition run by the Boston Blues Society where local/
- regional blues acts compete for the right to represent the society at the 
- Blues Foundation's International Blues Challenge in Memphis. A local showc
- ase of emerging acts rather than an established headliner. Tickets: https:
- //jazzboston.org/jazz-calendar?the-boston-blues-challenge&event_id=432320&
- fid=1
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-25-an-evening-with-acoustic-alchemy-2a9a35cc@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261025T233000Z
-DTEND:20261026T013000Z
-SUMMARY:An Evening With Acoustic Alchemy at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:British smooth-jazz guitar duo formed in the early 1980s\, know
- n for the twin-guitar interplay of nylon-string and steel-string leads. Re
- corded for MCA and GRP Records through the 1990s and earned two Grammy nom
- inations\; still active with recent releases. Tickets: https://jimmysoncon
- gress.com/event/an-evening-with-acoustic-alchemy/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-26-local-artist-series-jumbo-circus-peanuts-halloween-party-8dd0272c@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261026T230000Z
-DTEND:20261027T010000Z
-SUMMARY:Jumbo Circus Peanuts Halloween Party at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Billed explicitly as part of a venue's Local Artist Series\; no
-  independently verifiable information found for a band called Jumbo Circus
-  Peanuts beyond the event listing itself. Tickets: https://jimmysoncongres
- s.com/event/local-artist-series-jumbo-circus-peanuts-halloween-party/
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-27-an-evening-with-angela-bacari-family-ea5c6e95@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261027T223000Z
-DTEND:20261028T003000Z
-SUMMARY:An Evening with Angela Bacari & Family at Club Cafe
-LOCATION:Club Cafe\, Boston
-DESCRIPTION:Veteran cabaret and jazz-standards vocalist with a decades-long
-  career including 1970s-80s TV appearances (Dinah Shore Show\, Merv Griffi
- n Show) and an RCA recording\; now performs with family members\, includin
- g daughter Lisa Ferraro\, in New York\, Newport RI\, and Boston-area rooms
- . Tickets: https://jazzboston.org/jazz-calendar?an-evening-with-angela-bac
- ari-family&event_id=429116&fid=1
-CATEGORIES:vocal jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-28-five-masters-of-jazz-f6e09f89@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261028T233000Z
-DTEND:20261029T013000Z
-SUMMARY:Five Masters of Jazz at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:No independently verifiable information found for a specific to
- uring act or ensemble under this name\; appears to be a local/regional the
- med show billing. Treated as an unverified local act pending further data.
-  Tickets: https://jimmysoncongress.com/event/five-masters-of-jazz/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-29-gillian-margo-geoffrey-keezer-9f36afea@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261029T170000Z
-DTEND:20261029T190000Z
-SUMMARY:Gillian Margo & Geoffrey Keezer at Regattabar
-LOCATION:Regattabar\, Cambridge
-DESCRIPTION:Jazz vocalist Gillian Margot and Grammy-winning pianist Geoffre
- y Keezer\, a touring duo and recording partnership (their duets album Gill
- ian Margot & Geoffrey Keezer\, MarKeez Records\, 2025). Tickets: https://j
- azzboston.org/jazz-calendar?gillian-margo-geoffrey-keezer&event_id=415961&
- fid=1
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-29-gillian-margot-geoffrey-keezer-b313312e@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261029T230000Z
-DTEND:20261030T010000Z
-SUMMARY:Gillian Margot & Geoffrey Keezer at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Jazz vocalist Gillian Margot and Grammy-winning pianist Geoffre
- y Keezer\, a touring duo and recording partnership (their duets album Gill
- ian Margot & Geoffrey Keezer\, MarKeez Records\, 2025). Tickets: https://w
- ww.ticketweb.com/venue/regattabar-cambridge-ma/748814
-CATEGORIES:vocal jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-29-mathis-picard-5e6877bc@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261029T233000Z
-DTEND:20261030T013000Z
-SUMMARY:Mathis Picard at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Mathis Picard is a French-Malagasy jazz pianist\, composer\, an
- d bandleader\, Juilliard-trained under Kenny Barron and a Montreux Jazz Pi
- ano Competition finalist\, who blends stride piano with classical and elec
- tronic textures and has collaborated with Ron Carter\, Wynton Marsalis\, a
- nd Cyrille Aimée. Tickets: https://jimmysoncongress.com/event/mathis-pica
- rd/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-30-ella-hunt-performing-blindspot-0f66015d@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261030T230000Z
-DTEND:20261031T010000Z
-SUMMARY:Ella Hunt performing Blindspot at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:British singer-songwriter and actress (Saturday Night\, Dickins
- on) performing songs from her debut LP Blindspot\; an indie-pop/folk vocal
- ist\, not a jazz or blues artist. Tickets: https://www.ticketweb.com/venue
- /regattabar-cambridge-ma/748814
-CATEGORIES:vocal jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-30-santi-debriano-cb58792f@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261030T230000Z
-DTEND:20261031T010000Z
-SUMMARY:Santi Debriano at Scullers Jazz Club
-LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
-DESCRIPTION:Panama-born\, Brooklyn-raised jazz bassist and composer with ov
- er 130 recordings as sideman and leader\, having worked with Archie Shepp\
- , Pharoah Sanders\, Don Pullen\, Kirk Lightsey and Louis Hayes. Tickets: h
- ttps://www.ticketweb.com/event/santi-debriano-scullers-jazz-club-tickets/1
- 5045103
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-30-ally-venable-32ba12f4@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261030T233000Z
-DTEND:20261031T013000Z
-SUMMARY:Ally Venable at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Texas-born blues-rock guitarist\, singer\, and songwriter signe
- d to Ruf Records\, known for a Stevie Ray Vaughan-influenced style and a 2
- 023 Grammy-producer-helmed album (Tom Hambridge) featuring Buddy Guy and J
- oe Bonamassa. Tickets: https://jimmysoncongress.com/event/ally-venable/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-30-jazz-at-methuen-doug-leaffer-jazz-quartet-b0159855@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261030T233000Z
-DTEND:20261031T013000Z
-SUMMARY:Jazz at Methuen: Doug Leaffer Jazz Quartet at Methuen Memorial Musi
- c Hall
-LOCATION:Methuen Memorial Music Hall\, Methuen
-DESCRIPTION:Led by saxophonist Doug Leaffer\, a North Andover\, MA-based mu
- sician with decades of experience across jazz\, blues\, gospel\, and R&B w
- ho has played East Coast clubs from Miami to Montreal and internationally 
- in Taiwan\, Korea\, and Germany. Tickets: https://www.tix.com/ticket-sales
- /mmmh/7203
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-30-michael-feinstein-in-my-celebration-f41b5808@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261031T000000Z
-DTEND:20261031T020000Z
-SUMMARY:Michael Feinstein in My Celebration at Emerson Colonial Theatre
-LOCATION:Emerson Colonial Theatre\, Boston
-DESCRIPTION:Michael Feinstein is a five-time Grammy-nominated vocalist and 
- pianist known as "The Ambassador of the Great American Songbook\," a longt
- ime Concord Records recording artist and founder of the Great American Son
- gbook Initiative devoted to preserving the genre. Tickets: https://us.atgt
- ickets.com/events/michael-feinstein/emerson-colonial-theatre/
-CATEGORIES:vocal jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-31-pianist-benny-green-a51f84a1@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261031T230000Z
-DTEND:20261101T010000Z
-SUMMARY:Benny Green at Scullers Jazz Club
-LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
-DESCRIPTION:Benny Green is an acclaimed hard-bop pianist and former Art Bla
- key Jazz Messenger who recorded seven leader albums for Blue Note Records 
- in the 1990s and has worked extensively with Ray Brown\, Betty Carter\, an
- d Oscar Peterson. Tickets: https://www.ticketweb.com/event/benny-green-scu
- llers-jazz-club-tickets/14262494?pl=scullers
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-10-31-rock-and-soul-halloween-show-featuring-debo-ray-and-kemp-harris-7318fec4@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261101T000000Z
-DTEND:20261101T020000Z
-SUMMARY:The Rock and Soul Halloween Show at Boston Harbor Distillery
-LOCATION:Boston Harbor Distillery\, Boston
-DESCRIPTION:A Halloween bill pairing Grammy-nominated Boston/NY vocalist De
- bo Ray with veteran blues-soul-folk singer-songwriter Kemp Harris\, who ha
- s shared stages with Taj Mahal and Koko Taylor. Tickets: https://tickets.2
- 4hourmusic.com/eventperformances.asp?evt=1899
+DESCRIPTION:Soul and funk trio of drummer Nikki Glaspie\, formerly of Beyon
+ cé's band\, guitarist-vocalist Nick Cassarino and bassist Nate Edgar. The
+ ir fourth studio album\, "Never Alone\," came out in 2026 on GroundUP. Tic
+ kets: https://jimmysoncongress.com/event/the-nth-power/
 CATEGORIES:soul
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-11-01-jimmys-jazz-brunch-jim-dozet-trio-37930233@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261101T150000Z
-DTEND:20261101T170000Z
-SUMMARY:Jim Dozet Trio at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Jim Dozet is a Seacoast New Hampshire jazz guitarist with a jaz
- z guitar performance degree from the University of New Hampshire\, leading
-  his own trio across jazz\, funk and blues repertoire. Tickets: https://ji
- mmysoncongress.com/event/jimmys-jazz-brunch-jim-dozet-trio/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-01-demystifying-jazz-masterclass-581dfbf0@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261101T190000Z
-DTEND:20261101T210000Z
-SUMMARY:Demystifying Jazz Masterclass at Vokes Theater
-LOCATION:Vokes Theater\, Wayland
-DESCRIPTION:Free educational masterclass presented by Arts Wayland\, openin
- g its 2026-2027 season\, introducing jazz fundamentals to a general audien
- ce at Wayland High School Auditorium. An educational program rather than a
-  performance by a named headline artist. Tickets: https://jazzboston.org/j
- azz-calendar/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-01-ciara-moser-the-rose-of-battle-6e322738@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261102T000000Z
-DTEND:20261102T020000Z
-SUMMARY:Ciara Moser -- The Rose of Battle at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Irish-Austrian bassist and composer\, Berklee-trained and now B
- oston-based\, who blends Irish folk storytelling with modern jazz on her p
- roject The Rose of Battle\, inspired by Yeats and Kavanagh. Named DownBeat
-  Rising Star Electric Bassist (2025) and a 2024 Next Jazz Legacy Fellow. T
- ickets: https://www.ticketweb.com/venue/regattabar-cambridge-ma/748814
-CATEGORIES:vocal jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-01-huntertones-67245a52@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261102T003000Z
-DTEND:20261102T023000Z
-SUMMARY:Huntertones at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Horn-driven instrumental band formed at Ohio State University i
- n 2010 (originally the Dan White Sextet)\, now Brooklyn-based\, blending j
- azz\, funk\, soul and gospel\; members back Kurt Elling & Charlie Hunter's
-  SuperBlue and appear in The Late Show with Stephen Colbert's house band. 
- Tickets: https://jimmysoncongress.com/event/huntertones/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-02-jazzreach-s-metta-quintet-c6664ef4@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261103T000000Z
-DTEND:20261103T020000Z
-SUMMARY:JazzReach's Metta Quintet at Rockport Music
-LOCATION:37 Main St\, Rockport\, MA 01966
-DESCRIPTION:The resident touring ensemble of JazzReach\, a NYC-based nonpro
- fit (est. 1994) dedicated to jazz education and performance\; the quintet 
- has introduced nearly a million students across 200 communities to jazz an
- d has released acclaimed albums including Going to Meet the Man\, inspired
-  by James Baldwin's writing. Tickets: https://tickets.rockportmusic.org/ev
- ents
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-02-local-artist-series-the-tonymack-band-335cfe47@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261103T000000Z
-DTEND:20261103T020000Z
-SUMMARY:The Tonymack Band at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:The Tonymack Band is a seven-piece classic rock and R&B act\, n
- ot a jazz or blues group\, that has toured the NH/ME/MA Seacoast since 201
- 2 behind guitarist Tony Blockis and vocalist/harmonica player Paul Mackey.
-  They perform regularly at Jimmy's Jazz and Blues Club in Portsmouth\, NH.
-  Tickets: https://jimmysoncongress.com/event/local-artist-series-the-tonym
- ack-band/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-04-spyro-gyra-9af9baeb@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261105T003000Z
-DTEND:20261105T023000Z
-SUMMARY:Spyro Gyra at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Long-running American jazz fusion band formed in Buffalo in the
-  mid-1970s\; holds the record for most Grammy nominations without a win (s
- ix) and recorded for the major jazz labels MCA and GRP across three decade
- s. Tickets: https://jimmysoncongress.com/event/spyro-gyra/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-05-feldman-geospatial-presents-the-felipe-salles-quartet-3280c7e6@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261105T230000Z
-DTEND:20261106T010000Z
-SUMMARY:The Felipe Salles Quartet at Long Live Roxbury
-LOCATION:Long Live Roxbury\, Boston
-DESCRIPTION:Brazilian-born saxophonist/composer Felipe Salles\, UMass Amher
- st jazz studies professor and 2018 Guggenheim Fellow\, leading his working
-  quartet\; nine albums as a leader and multiple DownBeat best-of-year sele
- ctions. Tickets: https://jazzboston.org/jazz-calendar/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-05-jake-la-botz-live-5cfa9045@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261106T000000Z
-DTEND:20261106T020000Z
-SUMMARY:Jake La Botz at The Fallout Shelter
-LOCATION:The Fallout Shelter\, Norwood
-DESCRIPTION:American blues singer-songwriter and actor from Chicago who lea
- rned blues directly from prewar-era bluesmen Honeyboy Edwards and Homesick
-  James\; has released albums since 1999 and toured internationally\, along
- side film/TV acting credits (Animal Factory\, Gilmore Girls). Tickets: htt
- ps://www.extendedplaysessions.com/
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-05-joe-alterman-trio-e40c8b87@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261106T000000Z
-DTEND:20261106T020000Z
-SUMMARY:Joe Alterman Trio at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Atlanta-born\, NYU-trained jazz pianist known for groove-heavy\
- , blues-infused playing\; mentored by Les McCann and Ramsey Lewis\, and a 
- regular collaborator with tenor saxophonist Houston Person. Headlines at B
- lue Note\, Birdland\, Kennedy Center and Lincoln Center. Tickets: https://
- www.ticketweb.com/venue/regattabar-cambridge-ma/748814
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-05-greg-piccolo-and-heavy-juice-4c2c8f2e@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261106T003000Z
-DTEND:20261106T023000Z
-SUMMARY:Greg Piccolo and Heavy Juice at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Tenor saxophonist and vocalist Greg Piccolo\, who fronted Roomf
- ul of Blues for 25 years before forming Heavy Juice in 1994\; a multiple B
- lues Music Award nominee and New England Music Hall of Fame inductee. Tick
- ets: https://jimmysoncongress.com/event/greg-piccolo/
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-05-marcus-gilmore-journey-to-the-new-b3c8a430@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261106T003000Z
-DTEND:20261106T023000Z
-SUMMARY:Marcus Gilmore: Journey to the New at Berklee Performance Center
-LOCATION:136 Massachusetts Ave\, Boston\, MA 02115
-DESCRIPTION:Marcus Gilmore is a Grammy-winning jazz drummer\, grandson of R
- oy Haynes\, celebrated for shaping modern jazz drumming through long assoc
- iations with Chick Corea\, Vijay Iyer\, Steve Coleman\, and Gonzalo Rubalc
- aba. "Journey to the New" is tied to his recent live performances at Nublu
-  in New York. Tickets: https://www.berklee.edu/BPC
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-06-elan-trotman-25-years-in-music-1900-56d77359@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261107T000000Z
-DTEND:20261107T020000Z
-SUMMARY:Elan Trotman - 25 Years In Music at Scullers Jazz Club
-LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
-DESCRIPTION:Barbados-born\, Berklee-trained saxophonist and smooth-jazz rec
- ording artist\; multiple-time Jazz Artist of the Year at the Barbados Musi
- c Awards and New England Urban Music Awards\, and producer/host of the ann
- ual Barbados Jazz Excursion. Tickets: https://www.ticketweb.com/search?q=e
- lan+scullers
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-06-zahili-zamora-afro-cuban-jazz-quartet-1acfda5a@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261107T000000Z
-DTEND:20261107T020000Z
-SUMMARY:The Zahili Zamora Afro-Cuban Jazz Quartet at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Cuban-born\, Boston-based pianist\, vocalist and composer Zahil
- i Gonzalez Zamora\, a Berklee summa cum laude graduate who has headlined t
- he Monterey Jazz Festival and leads her Afro-Cuban jazz ensemble MIXCLA. T
- ickets: https://www.ticketweb.com/venue/regattabar-cambridge-ma/748814
-CATEGORIES:latin
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-06-weight-band-featuring-members-of-the-band-levon-helm-band-f3996e27@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261107T003000Z
-DTEND:20261107T023000Z
-SUMMARY:The Weight Band at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Americana/roots band formed in 2013 by Jim Weider (The Band's g
- uitarist\, 1985-2000) to continue The Band's legacy\; members Weider and B
- rian Mitchell both played in Levon Helm's touring band on the Grammy-winni
- ng album Electric Dirt. Tickets: https://jimmysoncongress.com/event/the-we
- ight-band/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-06-dennis-brennan-band-live-2d595496@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261107T020000Z
-DTEND:20261107T040000Z
-SUMMARY:Dennis Brennan Band at Regent Theatre
-LOCATION:Regent Theatre\, Arlington
-DESCRIPTION:Longtime Boston-area roots-rock/blues singer and harmonica play
- er\, performing since forming his band in 1992\; crosses between rock\, so
- ul\, blues and country\, with songs placed in films including Copland. A 2
- x NEMO Award winner for Outstanding Roots Rock Band. Tickets: https://rege
- nttheatre.com/events/dennis-brennan/
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-06-elan-trotman-25-years-in-music-2100-730710fd@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261107T020000Z
-DTEND:20261107T040000Z
-SUMMARY:Elan Trotman - 25 Years In Music at Scullers Jazz Club
-LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
-DESCRIPTION:Barbados-born\, Berklee-trained saxophonist and smooth-jazz rec
- ording artist\; multiple-time Jazz Artist of the Year at the Barbados Musi
- c Awards and New England Urban Music Awards\, and producer/host of the ann
- ual Barbados Jazz Excursion. Tickets: https://www.ticketweb.com/search?q=e
- lan+scullers
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-07-donal-fox-bearing-witness-to-humanity-b0ef4d8f@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261108T000000Z
-DTEND:20261108T020000Z
-SUMMARY:Donal Fox: Bearing Witness to Humanity at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Boston-based composer-pianist blending jazz improvisation with 
- classical forms (Bach\, Scarlatti\, Piazzolla\, Monk)\; a Guggenheim Fello
- w and the first African-American composer-in-residence with the St. Louis 
- Symphony\, he has recorded for Evidence and New World Records. Tickets: ht
- tps://www.ticketweb.com/venue/regattabar-cambridge-ma/748814
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-07-steven-feifke-friends-10th-album-celebration-1900-fc2d26d2@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261108T000000Z
-DTEND:20261108T020000Z
-SUMMARY:Steven Feifke & Friends - 10Th Album Celebration at Scullers Jazz C
- lub
-LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
-DESCRIPTION:Grammy-winning pianist/composer Steven Feifke\, the youngest-ev
- er winner of Best Large Jazz Ensemble Album (2023\, for Generation Gap Jaz
- z Orchestra)\, celebrates his 10th album release at Scullers Jazz Club. Ti
- ckets: https://www.ticketweb.com/search?q=steven+feifke+scullers
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-07-walter-parks-and-the-unlawful-assembly-live-c2e96efa@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261108T000000Z
-DTEND:20261108T020000Z
-SUMMARY:Walter Parks and The Unlawful Assembly at The Fallout Shelter
-LOCATION:The Fallout Shelter\, Norwood
-DESCRIPTION:Veteran guitarist Walter Parks\, a 10-year sideman to Woodstock
-  legend Richie Havens\, leads The Unlawful Assembly in reinterpretations o
- f historic American spirituals\, hymns and work songs through blues and go
- spel. Tickets: https://www.extendedplaysessions.com/
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-07-steven-feifke-friends-10th-album-celebration-2100-10797baa@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261108T020000Z
-DTEND:20261108T040000Z
-SUMMARY:Steven Feifke & Friends - 10Th Album Celebration at Scullers Jazz C
- lub
-LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
-DESCRIPTION:Grammy-winning pianist/composer Steven Feifke\, the youngest-ev
- er winner of Best Large Jazz Ensemble Album (2023\, for Generation Gap Jaz
- z Orchestra)\, celebrates his 10th album release at Scullers Jazz Club. Ti
- ckets: https://www.ticketweb.com/search?q=steven+feifke+scullers
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-08-jimmys-jazz-brunch-honey-bees-trio-60b56978@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261108T150000Z
-DTEND:20261108T170000Z
-SUMMARY:Honey Bees Trio at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:The Honey Bees Jazz Trio is the resident ensemble for Jimmy's J
- azz & Blues Club's Sunday jazz brunch\, playing swing-era and standards re
- pertoire. Tickets: https://jimmysoncongress.com/event/jimmys-jazz-brunch-h
- oney-bees-trio/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-08-qarts-gallery-jazz-series-ron-reid-liberty-quartet-179d3a57@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261108T210000Z
-DTEND:20261108T230000Z
-SUMMARY:QArts Gallery Jazz Series - Ron Reid Liberty Quartet at QArts Galle
- ry
-LOCATION:QArts Gallery\, Quincy
-DESCRIPTION:Headlined by bassist/steel pannist Ron Reid\, a Trinidad-born B
- erklee associate professor whose Liberty Quintet blends calypso and steelp
- an with jazz\; he has performed with Randy Weston\, Carmen Lundy and the C
- aribbean Jazz Project. Tickets: https://events.humanitix.com/qarts-gallery
- -jazz-concert-series-ron-reid/tickets?hxchl=hex-pfl
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-09-troy-roberts-quartet-9fb06bbd@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261110T003000Z
-DTEND:20261110T023000Z
-SUMMARY:Troy Roberts Quartet at Arrow Street Arts
-LOCATION:Arrow Street Arts\, Cambridge
-DESCRIPTION:Three-time Grammy-nominated Australian-born\, NYC-based saxopho
- nist and composer with sixteen releases as a leader\, who has toured and r
- ecorded with Joey DeFrancesco\, Kurt Elling and Christian McBride. Tickets
- : https://tickets.nejazzcollab.org/e/troy-roberts-quartet-nejc-arrow-stree
- t-jazz?utm_source=artsboston&utm_medium=calendar
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-09-jazz-composers-alliance-orchestra-in-concert-6c912481@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261110T010000Z
-DTEND:20261110T030000Z
-SUMMARY:Jazz Composers Alliance Orchestra in Concert at Berklee Performance
-  Center
-LOCATION:136 Massachusetts Ave\, Boston\, MA 02115
-DESCRIPTION:Boston's 21-piece Jazz Composers Alliance Orchestra\, founded i
- n 1985 and entering its 40th season\, performs new works by resident compo
- sers David Harris\, Darrell Katz\, Bob Pilkington\, and Mimi Rabson\, and 
- has collaborated with guest composers including Julius Hemphill\, Oliver L
- ake\, Maria Schneider\, and Dave Holland. Tickets: https://www.berklee.edu
- /BPC
-CATEGORIES:big band
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-10-jorge-perez-albela-trio-with-kenny-werner-and-john-lockwood-632ae30d@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261111T031500Z
-DTEND:20261111T051500Z
-SUMMARY:The Jorge Perez-Albela Trio with Kenny Werner and John Lockwood at 
- The Lilypad
-LOCATION:The Lilypad\, Cambridge
-DESCRIPTION:Trio led by Boston drummer Jorge Perez-Albela with pianist Kenn
- y Werner\, a Grammy-nominated composer and author of Effortless Mastery\, 
- and veteran Boston bassist John Lockwood (Gary Burton\, Dizzy Gillespie\, 
- Stan Getz\, Pat Metheny). Tickets: https://jazzboston.org/jazz-calendar/
-CATEGORIES:latin
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-11-dave-limina-s-wednesdave-blues-iii-38788aed@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261112T000000Z
-DTEND:20261112T020000Z
-SUMMARY:Dave Limina's Wednesdave Blues III at The Fallout Shelter
-LOCATION:The Fallout Shelter\, Norwood
-DESCRIPTION:Weekly residency led by Dave Limina\, Berklee College of Music 
- Piano Department chair and Hammond B3 organist\, a 20-year member of Ronni
- e Earl and the Broadcasters and author of the Berklee Press method book Ha
- mmond Organ Complete. Tickets: https://www.extendedplaysessions.com/
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-11-maryna-krut-cc1fea4c@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261112T003000Z
-DTEND:20261112T023000Z
-SUMMARY:Maryna Krut at The Platform Kendall
+UID:e-2027-01-14-gretchen-parlato-02821bd2@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270115T003000Z
+DTEND:20270115T023000Z
+SUMMARY:Gretchen Parlato at The Platform Kendall
 LOCATION:The Platform Kendall\, Cambridge
-DESCRIPTION:Maryna Krut is a Ukrainian singer and bandura virtuoso who blen
- ds folk\, pop\, and jazz influences. A Ukrainian X Factor/The Voice alum a
- nd 2020 Eurovision national-final finalist for Ukraine\, she now tours int
- ernationally\, including KEXP\, Lotus World Music & Arts Festival\, and Re
- eperbahn Festival dates. Tickets: https://www.theplatformkendall.org/produ
- ctions/maryna-krut-fy27/
-CATEGORIES:vocal jazz
+DESCRIPTION:Los Angeles-born jazz vocalist and three-time Grammy nominee\, 
+ for Live in NYC\, Flor and Lean In. Her 2011 album The Lost and Found was 
+ voted the No. 1 vocal album in DownBeat's critics poll. Tickets: https://w
+ ww.theplatformkendall.org/productions/gretchen-parlato/?utm_source=selfent
+ ry&utm_medium=paid_social&utm_campaign=gretchenparlato&utm_term=mktg&utm_c
+ ontent=bostix
+CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-11-11-toronzo-cannon-f894f0bc@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261112T003000Z
-DTEND:20261112T023000Z
-SUMMARY:Toronzo Cannon at Jimmy's Jazz & Blues Club
+UID:e-2027-01-14-dirty-dozen-brass-band-dae2fe38@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270115T003000Z
+DTEND:20270115T023000Z
+SUMMARY:The Dirty Dozen Brass Band at Jimmy's Jazz & Blues Club
 LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Chicago electric blues guitarist\, singer and songwriter signed
-  to Alligator Records\, known for blistering guitar work and socially poin
- ted original songwriting\; a ten-time Blues Music Award nominee. Tickets: 
- https://jimmysoncongress.com/event/toronzo-cannon/
-CATEGORIES:blues
+DESCRIPTION:New Orleans brass band founded in 1977\, blending the city's st
+ reet-parade tradition with funk and jazz. The group won a 2023 Grammy for 
+ "Stompin' Ground" with Aaron Neville. Tickets: https://jimmysoncongress.co
+ m/event/the-dirty-dozen-brass-band/
+CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-11-12-patti-austin-1800-05dc5bc8@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261112T230000Z
-DTEND:20261113T010000Z
-SUMMARY:Patti Austin at Jimmy's Jazz & Blues Club
+UID:e-2027-01-15-adam-neely-x-lau-noah-346bdae8@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270116T003000Z
+DTEND:20270116T023000Z
+SUMMARY:Adam Neely x Lau Noah at Jimmy's Jazz & Blues Club
 LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Patti Austin is a Grammy-winning jazz and R&B vocalist celebrat
- ed for her 1982 hit "Baby\, Come to Me" and decades of collaboration with 
- Quincy Jones\, who won Best Jazz Vocal Album for Avant Gershwin in 2008. T
- ickets: https://jimmysoncongress.com/event/patti-austin/
+DESCRIPTION:Duo pairing electric bassist and YouTube music educator Adam Ne
+ ely\, of Sungazer\, with Lau Noah\, a self-taught classical guitarist and 
+ composer from Catalonia based in New York. Tickets: https://jimmysoncongre
+ ss.com/event/adam-neely-x-lau-noah/
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-15-dirty-dozen-brass-band-59602ae7@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+SUMMARY:The Dirty Dozen Brass Band at The Platform Kendall
+LOCATION:The Platform Kendall\, Cambridge
+DESCRIPTION:New Orleans brass band founded in 1977\, blending the city's st
+ reet-parade tradition with funk and jazz. The group won a 2023 Grammy for 
+ "Stompin' Ground" with Aaron Neville. Tickets: https://www.theplatformkend
+ all.org/productions/the-dirty-brass-dozen-band/?utm_source=selfentry&utm_m
+ edium=paid_social&utm_campaign=dirtydozenbrassband&utm_term=mktg&utm_conte
+ nt=bostix
 CATEGORIES:soul
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-11-12-sheila-jordan-you-are-our-sunshine-306ec60c@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261113T000000Z
-DTEND:20261113T020000Z
-SUMMARY:Sheila Jordan: You Are Our Sunshine at The Mad Monkfish
-LOCATION:The Mad Monkfish\, Cambridge
-DESCRIPTION:A tribute concert at The Mad Monkfish honoring NEA Jazz Master 
- Sheila Jordan (1928-2025)\, the pioneering scat vocalist and first female 
- singer signed to Blue Note Records\; performed by musicians\, fans and fri
- ends rather than Jordan herself\, who died in August 2025. Tickets: https:
- //www.eventbrite.com/e/sheila-jordan-you-are-our-sunshine-tickets-19990035
- 92557
-CATEGORIES:vocal jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-12-tierney-sutton-and-tamir-hendelman-duo-fb81172c@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261113T000000Z
-DTEND:20261113T020000Z
-SUMMARY:Tierney Sutton and Tamir Hendelman Duo at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Nine-time Grammy-nominated jazz vocalist Tierney Sutton perform
- s in duo with acclaimed pianist Tamir Hendelman\, a longtime member of the
-  Clayton-Hamilton Jazz Orchestra and recording collaborator with Diana Kra
- ll and Natalie Cole. Tickets: https://www.ticketweb.com/venue/regattabar-c
- ambridge-ma/748814
-CATEGORIES:vocal jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-12-spire-lobby-series-presents-laszlo-gardony-quartet-on-the-mainstage-5668882b@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261113T003000Z
-DTEND:20261113T023000Z
-SUMMARY:Spire Lobby Series Presents: Laszlo Gardony Quartet on the Mainstag
- e! at Spire Center for the Performing Arts
-LOCATION:Spire Center for the Performing Arts\, Plymouth
-DESCRIPTION:Hungarian-American jazz pianist Laszlo Gardony\, a Berklee pian
- o professor since 1987 and winner of the Great American Jazz Piano Competi
- tion\, leads his quartet\; he has released 14 albums\, most on Sunnyside R
- ecords. Tickets: https://spirecenter.org/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-12-patti-austin-2030-a09f2a3c@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261113T013000Z
-DTEND:20261113T033000Z
-SUMMARY:Patti Austin at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Patti Austin is a Grammy-winning jazz and R&B vocalist celebrat
- ed for her 1982 hit "Baby\, Come to Me" and decades of collaboration with 
- Quincy Jones\, who won Best Jazz Vocal Album for Avant Gershwin in 2008. T
- ickets: https://jimmysoncongress.com/event/patti-austin-2/
-CATEGORIES:soul
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-13-bill-charlap-trio-with-david-wong-and-dennis-mackrel-1900-2831c163@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261114T000000Z
-DTEND:20261114T020000Z
-SUMMARY:Bill Charlap Trio with David Wong and Dennis Mackrel at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Grammy-winning jazz pianist Bill Charlap\, leader of one of jaz
- z's leading piano trios\, here appearing with bassist David Wong and drumm
- er Dennis Mackrel in place of his regular rhythm section\; a Blue Note Rec
- ords artist known for refined Great American Songbook interpretations. Tic
- kets: https://www.ticketweb.com/venue/regattabar-cambridge-ma/748814
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-13-guitarist-charlie-ballantine-3f863ad1@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261114T000000Z
-DTEND:20261114T020000Z
-SUMMARY:Charlie Ballantine at Scullers Jazz Club
+UID:e-2027-01-16-judy-carmichael-d0ac2f45@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:Judy Carmichael at Scullers Jazz Club
 LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
-DESCRIPTION:Indianapolis-based jazz guitarist who studied under David Baker
-  at Indiana University's Jacobs School of Music\; blends jazz\, rock\, and
-  folk influences and has released ten albums\, including the acclaimed 'Li
- fe Is Brief: The Music of Bob Dylan.' Tickets: https://www.ticketweb.com/e
- vent/charlie-ballantine-trio-scullers-jazz-club-tickets/14370724
+DESCRIPTION:Grammy-nominated stride pianist and vocalist\, nicknamed "Strid
+ e" by Count Basie. She hosts the public radio show and podcast Jazz Inspir
+ ed. Tickets: https://www.ticketweb.com/event/judy-carmichael-scullers-jazz
+ -club-tickets/14418874
 CATEGORIES:jazz
 END:VEVENT
 BEGIN:VEVENT
-UID:e-2026-11-13-bill-charlap-trio-with-david-wong-and-dennis-mackrel-2130-49b2a5dd@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261114T023000Z
-DTEND:20261114T043000Z
-SUMMARY:Bill Charlap Trio with David Wong and Dennis Mackrel at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Grammy-winning jazz pianist Bill Charlap\, leader of one of jaz
- z's leading piano trios\, here appearing with bassist David Wong and drumm
- er Dennis Mackrel in place of his regular rhythm section\; a Blue Note Rec
- ords artist known for refined Great American Songbook interpretations. Tic
- kets: https://www.ticketweb.com/venue/regattabar-cambridge-ma/748814
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-14-2026-rivers-rsc-jazz-festival-568f7d4e@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261114T230000Z
-DTEND:20261115T010000Z
-SUMMARY:2026 Rivers & RSC Jazz Festival at The Rivers School
-LOCATION:The Rivers School\, Weston
-DESCRIPTION:Annual jazz festival at The Rivers School Conservatory (RSC) in
-  Weston\, MA\, featuring student ensembles -- the Middle School Big Band\,
-  Rivers Big Band\, and Select Combos -- alongside RSC faculty-led groups a
- nd a featured guest artist. No 2026 lineup or named headliner was confirme
- d\; this is a school/community showcase\, not a professional touring act. 
- Tickets: https://host.nxt.blackbaud.com/registration-form/?formId=2f83cc42
- -4f45-4f50-8a8a-086439dda021&envId=p-hnxddq7xlkuqGK-xtB-jOw&zone=usa
-CATEGORIES:latin
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-14-bill-charlap-trio-with-david-wong-and-dennis-mackrel-28b9394a@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261115T000000Z
-DTEND:20261115T020000Z
-SUMMARY:Bill Charlap Trio with David Wong and Dennis Mackrel at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Grammy-winning jazz pianist Bill Charlap\, leader of one of jaz
- z's leading piano trios\, here appearing with bassist David Wong and drumm
- er Dennis Mackrel in place of his regular rhythm section\; a Blue Note Rec
- ords artist known for refined Great American Songbook interpretations. Tic
- kets: https://www.ticketweb.com/venue/regattabar-cambridge-ma/748814
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-14-shawnn-monteiro-2939f724@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261115T000000Z
-DTEND:20261115T020000Z
-SUMMARY:Shawnn Monteiro at Scullers Jazz Club
-LOCATION:400 Soldiers Field Rd\, Boston\, MA 02134
-DESCRIPTION:Jazz vocalist and daughter of Ellington bassist Jimmy Woode\, d
- iscovered by Mongo Santamaria\; she has shared stages with Clark Terry\, L
- ionel Hampton and Count Basie alumni across a three-decade recording caree
- r. Tickets: https://www.ticketweb.com/event/shawnn-monteiro-scullers-jazz-
- club-tickets/14293894?pl=scullers
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-14-plymouth-taskforce-to-end-homelessness-fundraiser-ft-the-yellowhouse-blues-band-6b4d9d4d@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261115T010000Z
-DTEND:20261115T030000Z
-SUMMARY:Plymouth Taskforce to End Homelessness - Fundraiser ft. The YellowH
- ouse Blues Band at Spire Center for the Performing Arts
-LOCATION:Spire Center for the Performing Arts\, Plymouth
-DESCRIPTION:A Plymouth Taskforce to End Homelessness benefit headlined by t
- he YellowHouse Blues Band\, a nine-piece Seacoast NH/ME blues and blues-ro
- ck act with horns that has raised over $160\,000 for area nonprofits and r
- egularly headlines Jimmy's Jazz and Blues Club. Tickets: https://spirecent
- er.org/
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-15-jimmys-jazz-brunch-brad-myrick-band-33f07c0d@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261115T150000Z
-DTEND:20261115T170000Z
-SUMMARY:Brad Myrick Band at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:No biographical information\, discography\, or press coverage c
- ould be found for the Brad Myrick Band\; appears to be a local act perform
- ing in Jimmy's regular jazz brunch series. Tickets: https://jimmysoncongre
- ss.com/event/jimmys-jazz-brunch-brad-myrick-band-2/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-15-new-york-voices-the-grand-finale-77229375@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261115T200000Z
-DTEND:20261115T220000Z
-SUMMARY:New York Voices: The Grand Finale at Scituate Performing Arts Cente
- r
-LOCATION:Scituate Performing Arts Center\, Scituate
-DESCRIPTION:New York Voices is a Grammy-winning vocal jazz quartet formed i
- n 1987 and signed to GRP Records\, acclaimed for close vocal-harmony work 
- including their Grammy-winning collaboration with the Count Basie Orchestr
- a. Tickets: https://sscmusic.org/new-york-voices
-CATEGORIES:vocal jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-15-chris-nifong-project-91a76bfc@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261115T200000Z
-DTEND:20261115T220000Z
-SUMMARY:The Chris Nifong Project at First Parish In Wayland
-LOCATION:First Parish In Wayland\, Wayland
-DESCRIPTION:Boston-area jazz/rock fusion project led by guitarist-composer 
- Chris Nifong\, who holds degrees in guitar performance and music education
-  from Boston Conservatory and runs Mystic Farm Records\, a small independe
- nt label and studio in Holden\, MA. Tickets: https://jazzboston.org/jazz-c
- alendar/
-CATEGORIES:fusion
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-15-laszlo-gardony-sextet-with-don-braden-stan-strickland-temidayo-balogun-avery-sharpe-yoron-israel-cebea85d@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261115T230000Z
-DTEND:20261116T010000Z
-SUMMARY:Laszlo Gardony Sextet with Don Braden\, Stan Strickland\, Temidayo 
- Balogun\, Avery Sharpe\, Yoron Israel at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:Hungarian-born pianist Laszlo Gardony\, Berklee Professor of Pi
- ano since 1987 and a Sunnyside Records recording artist\, leads a sextet o
- f veteran Boston jazz musicians including bassist Avery Sharpe (McCoy Tyne
- r's group\, 1980–2003) and saxophonist/flutist Don Braden (Wynton Marsal
- is\, Betty Carter). Tickets: https://www.ticketweb.com/venue/regattabar-ca
- mbridge-ma/748814
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-15-jazz-sunday-brian-friedland-birthday-jam-35441a0b@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261116T000000Z
-DTEND:20261116T020000Z
-SUMMARY:Jazz Sunday: Brian Friedland Birthday Jam at The Square Root
-LOCATION:The Square Root\, Roslindale
-DESCRIPTION:Led by Boston-based pianist/composer Brian Friedland\, an NEC-t
- rained bandleader known for his 'Household Items' project setting product 
- packaging text to sophisticated jazz\, and for leading several ensembles i
- ncluding a big band and a John Williams-themed funk-jazz group. Tickets: h
- ttps://jazzboston.org/jazz-calendar/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-15-terri-lyne-carrington-social-science-570237d2@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261116T003000Z
-DTEND:20261116T023000Z
-SUMMARY:Terri Lyne Carrington + Social Science at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:NEA Jazz Master and multiple Grammy-winning drummer\, composer 
- and educator\, leading her genre-blending ensemble Social Science (with Ma
- tthew Stevens and Aaron Parks) through jazz\, R&B and socially engaged imp
- rovisation. Tickets: https://jimmysoncongress.com/event/terri-lyne-carring
- ton/
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-16-local-artist-series-johnny-hoy-and-the-bluefish-0064c667@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261117T000000Z
-DTEND:20261117T020000Z
-SUMMARY:Johnny Hoy and the Bluefish at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Martha's Vineyard blues institution formed in 1991\, led by har
- monica player and vocalist Johnny Hoy\; recorded three albums for Tone Coo
- l Records and profiled by DownBeat for their devotion to classic blues. Ti
- ckets: https://jimmysoncongress.com/event/local-artist-series-johnny-hoy-a
- nd-the-bluefish/
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-18-earfull-at-the-regattabar-a6509661@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261119T003000Z
-DTEND:20261119T023000Z
-SUMMARY:Earfull at the Regattabar at Regattabar
-LOCATION:1 Bennett St\, Cambridge\, MA 02138
-DESCRIPTION:No independent biographical information could be found for this
-  act\; appears to be a group billed as "Earfull" performing at the Regatta
- bar in Cambridge. Tickets: https://www.ticketweb.com/venue/regattabar-camb
- ridge-ma/748814
-CATEGORIES:jazz
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-18-john-nemeth-0279dfd1@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261119T003000Z
-DTEND:20261119T023000Z
-SUMMARY:John Nemeth at Jimmy's Jazz & Blues Club
-LOCATION:135 Congress St\, Portsmouth\, NH 03801
-DESCRIPTION:Idaho-born blues singer and harmonica player leading The Blue D
- reamers\; a multiple Blues Music Award winner known for soul blues and tra
- ditional blues recordings. Tickets: https://jimmysoncongress.com/event/joh
- n-nemeth/
-CATEGORIES:blues
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-19-feldman-geospatial-presents-fwd-fiuczynski-wirth-and-dennard-00402af8@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261119T230000Z
-DTEND:20261120T010000Z
-SUMMARY:FWD: Fiuczynski\, Wirth and Dennard at Long Live Roxbury
-LOCATION:Long Live Roxbury\, Boston
-DESCRIPTION:A jazz-fusion trio led by guitarist David "Fuze" Fiuczynski (Sc
- reaming Headless Torsos\, 2011 Guggenheim Fellow) and drummer Kenwood Denn
- ard (Grammy winner\; Miles Davis\, Herbie Hancock\, Dizzy Gillespie)\, wit
- h bassist Wes Wirth. Tickets: https://jazzboston.org/jazz-calendar/
-CATEGORIES:fusion
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-19-john-scofield-s-electrospective-featuring-oteil-burbridge-larry-goldings-adam-deitch-7f7f7203@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261120T000000Z
-DTEND:20261120T020000Z
-SUMMARY:John Scofield's Electrospective at Somerville Theatre
-LOCATION:Somerville Theatre\, Somerville
-DESCRIPTION:Headlined by John Scofield\, a three-time Grammy-winning jazz g
- uitarist who toured with Miles Davis and Gary Burton\; this electric proje
- ct unites him with bassist Oteil Burbridge (Allman Brothers/Dead & Company
- )\, organist Larry Goldings and drummer Adam Deitch. Tickets: https://www.
- globalartslive.org/content/event_page/10407
-CATEGORIES:fusion
-END:VEVENT
-BEGIN:VEVENT
-UID:e-2026-11-19-seth-walker-live-23ba6ac1@jazz-weekly.bitdoktor.github.io
-DTSTAMP:20261020T174341Z
-DTSTART:20261120T000000Z
-DTEND:20261120T020000Z
-SUMMARY:Seth Walker at The Fallout Shelter
+UID:e-2027-01-16-debo-ray-band-live-b1032dbc@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:The Debo Ray Band at The Fallout Shelter
 LOCATION:The Fallout Shelter\, Norwood
-DESCRIPTION:North Carolina-born\, Austin-based blues/roots singer-guitarist
-  whose albums (Leap of Faith\, Gotta Get Back) have charted on Billboard's
-  Top Blues Albums chart\; records for the independent Royal Potato Family 
- label. Tickets: https://www.extendedplaysessions.com/
-CATEGORIES:blues
+DESCRIPTION:Boston-area vocalist\, composer and Berklee voice professor\, G
+ rammy-nominated for her work with Terri Lyne Carrington's band Social Scie
+ nce. She is also music director of Women of the World and released her sel
+ f-titled debut album in 2025. Tickets: https://bostix.org/event/the-debo-r
+ ay-band-live/
+CATEGORIES:soul
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-16-aj-the-groove-pca-jazz-series-074845f8@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270117T003000Z
+DTEND:20270117T023000Z
+SUMMARY:AJ & the Groove - PCA Jazz Series at Parish Center for the Arts
+LOCATION:Parish Center for the Arts\, Westford
+DESCRIPTION:Small group with vocals\, saxophone\, guitar\, piano\, upright 
+ bass and drums\, playing familiar standards with reworked grooves. The ban
+ d played the 2025 Medford Jazz Festival. Tickets: https://parisharts.squar
+ e.site/
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-17-jimmys-jazz-brunch-mark-shilansky-trio-cddf482a@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270117T150000Z
+DTEND:20270117T170000Z
+SUMMARY:Mark Shilansky Trio at Jimmy's Jazz & Blues Club
+LOCATION:135 Congress St\, Portsmouth\, NH 03801
+DESCRIPTION:Trio led by pianist\, vocalist and composer Mark Shilansky\, wh
+ o has taught at Berklee College of Music since 1997. His faculty profile c
+ redits him on more than 60 recordings\; he grew up near Concord\, NH. Tick
+ ets: https://jimmysoncongress.com/event/jimmys-jazz-brunch-mark-shilansky-
+ trio/
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-17-april-varner-4b99138d@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270118T003000Z
+DTEND:20270118T023000Z
+SUMMARY:April Varner at Jimmy's Jazz & Blues Club
+LOCATION:135 Congress St\, Portsmouth\, NH 03801
+DESCRIPTION:New York-based jazz vocalist from Toledo\, Ohio\, who won the 2
+ 023 International Ella Fitzgerald Jazz Vocal Competition. Her albums inclu
+ de the 2024 debut "April" and the Fitzgerald tribute "Ella." Tickets: http
+ s://jimmysoncongress.com/event/april-varner/
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-18-local-artist-series-emilys-garage-band-752af8dd@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270119T000000Z
+DTEND:20270119T020000Z
+SUMMARY:Emily’s Garage Band at Jimmy's Jazz & Blues Club
+LOCATION:135 Congress St\, Portsmouth\, NH 03801
+DESCRIPTION:Nine-piece\, horn-driven New Hampshire band playing funk\, soul
+  and dance classics by Tower of Power\, Rick James\, Al Green\, Prince and
+  others. Tickets: https://jimmysoncongress.com/event/local-artist-series-e
+ milys-garage-band/
+CATEGORIES:soul
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-22-knickerbocker-all-stars-4b9aff91@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270123T010000Z
+DTEND:20270123T030000Z
+SUMMARY:Knickerbocker All-Stars at Spire Center for the Performing Arts
+LOCATION:Spire Center for the Performing Arts\, Plymouth
+DESCRIPTION:Nine-piece band from Westerly\, Rhode Island\, playing rhythm a
+ nd blues\, jump blues\, swing and soul from the 1950s through the 1970s. I
+ ts albums include "Open Mic at the Knick" and "Texas Rhody Blues." Tickets
+ : https://spirecenter.org/
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-23-otis-grove-live-album-release-show-5bf344ef@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270124T000000Z
+DTEND:20270124T020000Z
+SUMMARY:Otis Grove Live Album Release Show at The Fallout Shelter
+LOCATION:The Fallout Shelter\, Norwood
+DESCRIPTION:Boston organ trio that has mixed soulful organ funk\, jazz and 
+ garage rock since 2002. Its albums include Crank It Up (2007) and The Runk
+  (2010). Tickets: https://www.extendedplaysessions.com/
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-24-jimmys-jazz-brunch-chris-hersch-trio-15ce2ed2@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270124T150000Z
+DTEND:20270124T170000Z
+SUMMARY:Chris Hersch Trio at Jimmy's Jazz & Blues Club
+LOCATION:135 Congress St\, Portsmouth\, NH 03801
+DESCRIPTION:Trio led by Chris Hersch\, a Boston-based guitarist and banjois
+ t who studied jazz guitar at New England Conservatory. He was a founding m
+ ember of the Daniel Bennett Group\, leads the western swing band Chris Her
+ sch & The MoonRaiders and co-founded Say Darling. Tickets: https://jimmyso
+ ncongress.com/event/jimmys-jazz-brunch-chris-hersch-trio/
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-24-wintersounds-concert-ize-trio-c9d564cf@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270124T210000Z
+DTEND:20270124T230000Z
+SUMMARY:Wintersounds Concert: Ize Trio at Eustis Estate
+LOCATION:Eustis Estate\, Milton
+DESCRIPTION:Boston-based trio of pianist Chase Morrin\, Cypriot percussioni
+ st George Lernis and Palestinian cellist Naseem Alatrash\, who met through
+  the Berklee Global Jazz Institute. They blend jazz with Middle Eastern an
+ d other global traditions on The Global Suites (2024) and Global Prayer (2
+ 026). Tickets: https://my.historicnewengland.org/26495/ize-trio
+CATEGORIES:jazz
+END:VEVENT
+BEGIN:VEVENT
+UID:e-2027-01-24-emma-smith-44afb736@jazz-weekly.bitdoktor.github.io
+DTSTAMP:20261225T224331Z
+DTSTART:20270124T220000Z
+DTEND:20270125T000000Z
+SUMMARY:Emma Smith at Rockport Music
+LOCATION:37 Main St\, Rockport\, MA 01966
+DESCRIPTION:British jazz vocalist\, winner of Jazz Vocalist of the Year at 
+ the 2024 Parliamentary Jazz Awards and a former member of the Puppini Sist
+ ers. Her 2025 album Bitter Orange (La Reserve) takes on the Great American
+  Songbook. Tickets: https://tickets.rockportmusic.org/11032/11033
+CATEGORIES:vocal jazz
 END:VEVENT
 END:VCALENDAR
